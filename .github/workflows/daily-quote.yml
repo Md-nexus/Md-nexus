@@ -2,28 +2,45 @@ name: Daily Quote Update
 
 on:
   schedule:
-    - cron: "0 0 * * *" # Runs every day at midnight UTC
+    - cron: "0 */8 * * *" # Runs 3 times a day (00:00, 08:00, 16:00 UTC)
   workflow_dispatch:
+
+permissions:
+  contents: write
 
 jobs:
   update-quote:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v3
+      - name: Checkout repository
+        uses: actions/checkout@v4
 
       - name: Set up Python
-        uses: actions/setup-python@v4
+        uses: actions/setup-python@v5
         with:
-          python-version: 3.x
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install dependencies (if any)
+        run: |
+          if [ -f requirements.txt ]; then
+            pip install -r requirements.txt
+          fi
 
       - name: Run quote updater
-        run: |
-          python quote_updater.py
+        run: python quote_updater.py
 
-      - name: Commit changes
+      - name: Commit and push if README changed
         run: |
           git config --global user.name "github-actions[bot]"
-          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          if git diff --quiet README.md; then
+            echo "No changes to README.md; skipping commit."
+            exit 0
+          fi
+
           git add README.md
-          git commit -m "🔁 Daily quote update"
+          git commit -m "🔁 Quote update"
+          git pull --rebase --autostash origin HEAD
           git push
