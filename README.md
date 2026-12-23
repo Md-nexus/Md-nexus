@@ -102,7 +102,7 @@ philosophy:
 <div align="center">
 
 <!--QUOTE_START-->
-🧠 **Daily Thought:** *"Talk is cheap. Show me the code. – Linus Torvalds"*
+🧠 **Daily Thought:** *"Curiosity is the compass. Bugs are just detours."*
 <!--QUOTE_END-->
 
 <br/><br/>
