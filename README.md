@@ -102,7 +102,7 @@ philosophy:
 <div align="center">
 
 <!--QUOTE_START-->
-<code>[daily_thought]</code> <em>"Curiosity is the compass. Bugs are just detours."</em>
+🧠 **Daily Thought:** *"Curiosity is the compass. Bugs are just detours."*
 <!--QUOTE_END-->
 
 <br/><br/>
