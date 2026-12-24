@@ -27,6 +27,9 @@ jobs:
 
       - name: Add cyberpunk HUD frame to snake
         run: |
+          # The snk container writes dist/ as root, so give it back to the runner user.
+          sudo chown -R "$(id -u):$(id -g)" dist
+
           python3 - <<'EOF'
           path = "dist/snake-hud.svg"
           svg = open(path, encoding="utf-8").read()
