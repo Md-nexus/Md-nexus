@@ -1,48 +1,45 @@
 <div align="center">
 
-<!-- Boot Banner -->
 <img src="https://raw.githubusercontent.com/Md-nexus/Md-nexus/main/assets/header.svg" alt="MD-NEXUS — local-first systems, engineering, tools" width="100%" />
 
-<!-- Animated Typing Subhead -->
 <a href="https://github.com/Md-nexus">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=620&lines=Building+whatever+grabs+my+brain+at+2AM.;Why+doesn't+this+exist+already%3F+Let's+build+it.;No+roadmap.+Just+rabbit+holes%2C+benchmarks%2C+and+bugs.;Curiosity+%E2%80%A2+Necessity+%E2%80%A2+Spite" alt="Typing SVG" />
 </a>
 
 <br/>
 
-<p>
-  <a href="https://github.com/Md-nexus"><img src="https://img.shields.io/badge/MODE-BUILD_%26_BREAK-0d1117?style=flat-square&labelColor=111827&color=38bdf8" /></a>
-  <a href="https://github.com/Md-nexus?tab=repositories"><img src="https://img.shields.io/badge/STACK-FLUTTER_%7C_PYTHON_%7C_RUST_%7C_C-0d1117?style=flat-square&labelColor=111827&color=38bdf8" /></a>
-  <a href="https://github.com/Md-nexus"><img src="https://img.shields.io/badge/ETHOS-LOCAL--FIRST_%26_ZERO--COST-0d1117?style=flat-square&labelColor=111827&color=38bdf8" /></a>
-  <a href="https://github.com/Md-nexus?tab=repositories"><img src="https://img.shields.io/badge/ORBIT-LOW_EARTH_DEV-0d1117?style=flat-square&labelColor=111827&color=38bdf8" /></a>
-  <img src="https://komarev.com/ghpvc/?username=md-nexus&style=flat-square&color=0d1117&labelColor=111827&label=VISITS" alt="Profile Views" />
-</p>
+<a href="https://github.com/Md-nexus"><img src="https://img.shields.io/badge/MODE-BUILD_%26_BREAK-0d1117?style=flat-square&labelColor=111827&color=38bdf8" /></a>
+<a href="https://github.com/Md-nexus?tab=repositories"><img src="https://img.shields.io/badge/STACK-FLUTTER_%7C_PYTHON_%7C_RUST_%7C_C-0d1117?style=flat-square&labelColor=111827&color=38bdf8" /></a>
+<a href="https://github.com/Md-nexus"><img src="https://img.shields.io/badge/ETHOS-LOCAL--FIRST_%26_ZERO--COST-0d1117?style=flat-square&labelColor=111827&color=38bdf8" /></a>
+<a href="https://github.com/Md-nexus?tab=repositories"><img src="https://img.shields.io/badge/ORBIT-LOW_EARTH_DEV-0d1117?style=flat-square&labelColor=111827&color=38bdf8" /></a>
+<img src="https://komarev.com/ghpvc/?username=md-nexus&style=flat-square&color=0d1117&labelColor=111827&label=VISITS" alt="Profile Views" />
 
 </div>
 
 ---
 
-### `>_ whoami`
+## 🛰️ About
+
+Scatterbrained hobbyist and systems tinkerer. I build the tools I wish existed, usually after asking *"why doesn't this exist already?"* or *"why is this so complicated?"*
+
+- Local-first, offline-capable, zero-cost wherever possible.
+- No hype, no fluff — just clean tools that solve real problems.
+- My workflow: dive into a rabbit hole, break it, learn why, rebuild it cleaner.
 
 ```yaml
 handle:    Md-nexus
-role:      Scatterbrained hobbyist & systems tinkerer
+role:      Hobbyist engineer & systems tinkerer
 trigger:   "why doesn't this exist already?" || "why is this so complicated?"
 workflow:  dive_into_rabbit_hole() -> break_it() -> learn_why() -> rebuild_cleaner()
-philosophy:
-  - local-first, offline-capable, zero-cost wherever possible
-  - no hype, no fluff — just tools I wish existed
-signal:    strong
-noise:     low
 ```
 
 ---
 
-### `>_ active_builds`
+## 🚀 Active Builds
 
-> `[!]` All links below point to **public** repositories. If it is not in this table, it is still in the lab.
+> All links below point to **public** repositories. If it is not listed here, it is still in the lab.
 
-| Project | Overview | Architecture / Stack | Status |
+| Project | Overview | Stack | Status |
 | :--- | :--- | :--- | :---: |
 | **[Hoard](https://github.com/Md-nexus/Hoard)** | Save videos from Instagram, TikTok, X and 1000+ more sites straight from the Android share sheet — runs in the background. | `Flutter` `Kotlin` `yt-dlp` | `ACTIVE` |
 | **[The Citizen's Handbook](https://github.com/Md-nexus/The-Citizen-s-Handbook)** | Open-source, offline-first Nigerian civic-rights and legal-literacy platform. Know your rights. Understand the law. Protect yourself. | `Kotlin` `Flutter` `Offline-first` | `ACTIVE` |
@@ -52,35 +49,9 @@ noise:     low
 
 ---
 
-### `>_ mission_control`
+## 🧰 Tech Stack
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**CURRENT ORBIT**
-- Shipping local-first mobile tools
-- Training a language model from zero
-- Turning messy media workflows into one-click pipelines
-
-</td>
-<td width="50%" valign="top">
-
-**DIAGNOSTICS**
-- Build state: `GREEN`
-- Open rabbit holes: `∞`
-- Coffee reserves: `REFUELING`
-- Next launch: `TBD`
-
-</td>
-</tr>
-</table>
-
----
-
-### `>_ tech_matrix`
-
-<p align="left">
+<p align="center">
   <img src="https://img.shields.io/badge/Flutter-0d1117?style=flat-square&logo=flutter&logoColor=54C5F8" />
   <img src="https://img.shields.io/badge/Dart-0d1117?style=flat-square&logo=dart&logoColor=0175C2" />
   <img src="https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=FFD43B" />
@@ -100,7 +71,7 @@ noise:     low
 
 ---
 
-### `>_ telemetry`
+## 📡 Telemetry
 
 <div align="center">
 
@@ -123,9 +94,6 @@ noise:     low
   <img src="https://streak-stats.demolab.com/?user=md-nexus&hide_border=true&background=0d1117&ring=38bdf8&fire=38bdf8&currStreakLabel=f8fafc&sideLabels=94a3b8&currStreakNum=f8fafc&sideNums=f8fafc&dates=64748b" alt="GitHub streak" />
 </picture>
 
-<br/>
-<sub><code>STREAK + CONTRIBUTION TELEMETRY AUTO-SYNCS DAILY VIA GITHUB ACTIONS</code></sub>
-
 </div>
 
 ---
@@ -133,12 +101,12 @@ noise:     low
 <div align="center">
 
 <!--QUOTE_START-->
-🧠 **Daily Thought:** *"Talk is cheap. Show me the code. – Linus Torvalds"*
+🧠 **Daily Thought:** *"Simplicity is the soul of efficiency. – Austin Freeman"*
 
-<sub>`SYNC // 2026-12-24 01:45 UTC`</sub>
+<sub>`SYNC // 2026-12-24 01:51 UTC`</sub>
 <!--QUOTE_END-->
 
-<br/><br/>
+<br/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:111827,100:0d1117&height=90&section=footer" />
