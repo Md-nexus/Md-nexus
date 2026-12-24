@@ -1,4 +1,4 @@
-name: Daily Quote Update
+name: Daily Profile Sync
 
 on:
   schedule:
@@ -8,8 +8,13 @@ on:
 permissions:
   contents: write
 
+# Avoid overlapping runs racing to push.
+concurrency:
+  group: daily-profile-sync
+  cancel-in-progress: false
+
 jobs:
-  update-quote:
+  sync-readme:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -29,10 +34,12 @@ jobs:
       - name: Run quote updater
         run: python quote_updater.py
 
-      - name: Commit and push if README changed
+      - name: Commit and push README
         run: |
-          git config --global user.name "github-actions[bot]"
-          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # Commit as the profile owner so the contribution graph and streak
+          # count these commits. The noreply email is tied to the account.
+          git config --global user.name "Md-nexus"
+          git config --global user.email "131878048+Md-nexus@users.noreply.github.com"
 
           if git diff --quiet README.md; then
             echo "No changes to README.md; skipping commit."
@@ -40,6 +47,6 @@ jobs:
           fi
 
           git add README.md
-          git commit -m "🔁 Quote update"
-          git pull --rebase --autostash origin HEAD
+          git commit -m "🔁 Daily profile sync"
+          git pull --rebase --autostash origin main
           git push

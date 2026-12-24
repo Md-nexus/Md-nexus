@@ -1,11 +1,7 @@
 <div align="center">
 
-<!-- Theme-aware Header Banner -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:111827,100:0f172a&height=180&section=header&text=MD-NEXUS&fontSize=56&fontColor=f8fafc&fontAlignY=38&desc=LOCAL-FIRST%20%E2%80%A2%20SYSTEMS%20%E2%80%A2%20TOOLS&descAlignY=60&descSize=16&descColor=38bdf8&animation=fadeIn" />
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:e2e8f0,50:cbd5e1,100:94a3b8&height=180&section=header&text=MD-NEXUS&fontSize=56&fontColor=0f172a&fontAlignY=38&desc=LOCAL-FIRST%20%E2%80%A2%20SYSTEMS%20%E2%80%A2%20TOOLS&descAlignY=60&descSize=16&descColor=0369a1&animation=fadeIn" />
-  <img alt="MD-NEXUS Header" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:111827,100:0f172a&height=180&section=header&text=MD-NEXUS&fontSize=56&fontColor=f8fafc&fontAlignY=38&desc=LOCAL-FIRST%20%E2%80%A2%20SYSTEMS%20%E2%80%A2%20TOOLS&descAlignY=60&descSize=16&descColor=38bdf8&animation=fadeIn" width="100%" />
-</picture>
+<!-- Boot Banner -->
+<img src="https://raw.githubusercontent.com/Md-nexus/Md-nexus/main/assets/header.svg" alt="MD-NEXUS — local-first systems, engineering, tools" width="100%" />
 
 <!-- Animated Typing Subhead -->
 <a href="https://github.com/Md-nexus">
@@ -18,6 +14,7 @@
   <a href="https://github.com/Md-nexus"><img src="https://img.shields.io/badge/MODE-BUILD_%26_BREAK-0d1117?style=flat-square&labelColor=111827&color=38bdf8" /></a>
   <a href="https://github.com/Md-nexus?tab=repositories"><img src="https://img.shields.io/badge/STACK-FLUTTER_%7C_PYTHON_%7C_RUST_%7C_C-0d1117?style=flat-square&labelColor=111827&color=38bdf8" /></a>
   <a href="https://github.com/Md-nexus"><img src="https://img.shields.io/badge/ETHOS-LOCAL--FIRST_%26_ZERO--COST-0d1117?style=flat-square&labelColor=111827&color=38bdf8" /></a>
+  <a href="https://github.com/Md-nexus?tab=repositories"><img src="https://img.shields.io/badge/ORBIT-LOW_EARTH_DEV-0d1117?style=flat-square&labelColor=111827&color=38bdf8" /></a>
   <img src="https://komarev.com/ghpvc/?username=md-nexus&style=flat-square&color=0d1117&labelColor=111827&label=VISITS" alt="Profile Views" />
 </p>
 
@@ -35,19 +32,49 @@ workflow:  dive_into_rabbit_hole() -> break_it() -> learn_why() -> rebuild_clean
 philosophy:
   - local-first, offline-capable, zero-cost wherever possible
   - no hype, no fluff — just tools I wish existed
+signal:    strong
+noise:     low
 ```
 
 ---
 
 ### `>_ active_builds`
 
+> `[!]` All links below point to **public** repositories. If it is not in this table, it is still in the lab.
+
 | Project | Overview | Architecture / Stack | Status |
 | :--- | :--- | :--- | :---: |
-| **[Kaizoku Banka](https://github.com/Md-nexus/Kaizoku-Banka)** | Cross-platform anime & manga platform with encrypted uninstall-surviving offline storage, reader tap zones, and a branching skill tree. | `Flutter` `Supabase` `Kotlin` `GitHub Actions` | `ACTIVE` |
-| **[The Citizen's Handbook](https://github.com/Md-nexus/The-Citizen-s-Handbook)** | Open-source Nigerian legal literacy app & structured citation framework designed for verifiable, offline-ready access. | `Flutter` `Dart` `Apache-2.0 / CC BY 4.0` | `ACTIVE` |
-| **[StyleMe](https://github.com/Md-nexus/Style-me)** | Local-first AI wardrobe stylist & stylised 3D mannequin try-on tool. *(Private dev repo)* | `Flutter` `Rust` `Local AI` | `R&D` |
+| **[Hoard](https://github.com/Md-nexus/Hoard)** | Save videos from Instagram, TikTok, X and 1000+ more sites straight from the Android share sheet — runs in the background. | `Flutter` `Kotlin` `yt-dlp` | `ACTIVE` |
+| **[The Citizen's Handbook](https://github.com/Md-nexus/The-Citizen-s-Handbook)** | Open-source, offline-first Nigerian civic-rights and legal-literacy platform. Know your rights. Understand the law. Protect yourself. | `Kotlin` `Flutter` `Offline-first` | `ACTIVE` |
+| **[Chain-Cert](https://github.com/Md-nexus/Chain-Cert)** | Decentralized credential verification protocol. Tamper-proof academic and professional document auditing on Ethereum Sepolia. | `JavaScript` `Solidity` `Ethereum` | `LIVE` |
 | **[SLM](https://github.com/Md-nexus/SLM)** | Small language model built from scratch — tokenizers, attention, training loops, one bug at a time. | `Python` `PyTorch` | `LAB` |
-| **[Hardsubber Tool](https://github.com/Md-nexus/Hardsubber_Tool)** | Fast batch-hardcoding subtitle tool built because existing workflows were clunky. | `Python` `FFmpeg` | `SHIPPED` |
+| **[Hardsubber Tool](https://github.com/Md-nexus/Hardsubber_Tool)** | Fast batch subtitle burn-in tool, built because the existing workflows were clunky. | `Python` `FFmpeg` | `SHIPPED` |
+
+---
+
+### `>_ mission_control`
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**CURRENT ORBIT**
+- Shipping local-first mobile tools
+- Training a language model from zero
+- Turning messy media workflows into one-click pipelines
+
+</td>
+<td width="50%" valign="top">
+
+**DIAGNOSTICS**
+- Build state: `GREEN`
+- Open rabbit holes: `∞`
+- Coffee reserves: `REFUELING`
+- Next launch: `TBD`
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -62,6 +89,7 @@ philosophy:
   <img src="https://img.shields.io/badge/Kotlin-0d1117?style=flat-square&logo=kotlin&logoColor=7F52FF" />
   <img src="https://img.shields.io/badge/PyTorch-0d1117?style=flat-square&logo=pytorch&logoColor=EE4C2C" />
   <img src="https://img.shields.io/badge/Supabase-0d1117?style=flat-square&logo=supabase&logoColor=3ECF8E" />
+  <img src="https://img.shields.io/badge/Solidity-0d1117?style=flat-square&logo=solidity&logoColor=FFFFFF" />
   <img src="https://img.shields.io/badge/Cloudflare-0d1117?style=flat-square&logo=cloudflare&logoColor=F38020" />
   <img src="https://img.shields.io/badge/Linux-0d1117?style=flat-square&logo=linux&logoColor=FCC624" />
   <img src="https://img.shields.io/badge/FFmpeg-0d1117?style=flat-square&logo=ffmpeg&logoColor=007808" />
@@ -79,21 +107,24 @@ philosophy:
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=md-nexus&show_icons=true&hide_border=true&bg_color=0d1117&title_color=f8fafc&icon_color=38bdf8&text_color=94a3b8" />
   <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=md-nexus&show_icons=true&hide_border=true&bg_color=f8fafc&title_color=0f172a&icon_color=0369a1&text_color=475569" />
-  <img height="155" src="https://github-readme-stats.vercel.app/api?username=md-nexus&show_icons=true&hide_border=true&bg_color=0d1117&title_color=f8fafc&icon_color=38bdf8&text_color=94a3b8" />
+  <img height="155" src="https://github-readme-stats.vercel.app/api?username=md-nexus&show_icons=true&hide_border=true&bg_color=0d1117&title_color=f8fafc&icon_color=38bdf8&text_color=94a3b8" alt="GitHub stats" />
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=md-nexus&layout=compact&hide_border=true&bg_color=0d1117&title_color=f8fafc&text_color=94a3b8" />
   <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=md-nexus&layout=compact&hide_border=true&bg_color=f8fafc&title_color=0f172a&text_color=475569" />
-  <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=md-nexus&layout=compact&hide_border=true&bg_color=0d1117&title_color=f8fafc&text_color=94a3b8" />
+  <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=md-nexus&layout=compact&hide_border=true&bg_color=0d1117&title_color=f8fafc&text_color=94a3b8" alt="Top languages" />
 </picture>
 
 <br/>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=md-nexus&hide_border=true&background=0d1117&ring=38bdf8&fire=38bdf8&currStreakLabel=f8fafc&sideLabels=94a3b8&currStreakNum=f8fafc&sideNums=f8fafc&dates=64748b" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=md-nexus&hide_border=true&background=f8fafc&ring=0369a1&fire=0369a1&currStreakLabel=0f172a&sideLabels=475569&currStreakNum=0f172a&sideNums=0f172a&dates=64748b" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=md-nexus&hide_border=true&background=0d1117&ring=38bdf8&fire=38bdf8&currStreakLabel=f8fafc&sideLabels=94a3b8&currStreakNum=f8fafc&sideNums=f8fafc&dates=64748b" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=md-nexus&hide_border=true&background=0d1117&ring=38bdf8&fire=38bdf8&currStreakLabel=f8fafc&sideLabels=94a3b8&currStreakNum=f8fafc&sideNums=f8fafc&dates=64748b" />
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=md-nexus&hide_border=true&background=f8fafc&ring=0369a1&fire=0369a1&currStreakLabel=0f172a&sideLabels=475569&currStreakNum=0f172a&sideNums=0f172a&dates=64748b" />
+  <img src="https://streak-stats.demolab.com/?user=md-nexus&hide_border=true&background=0d1117&ring=38bdf8&fire=38bdf8&currStreakLabel=f8fafc&sideLabels=94a3b8&currStreakNum=f8fafc&sideNums=f8fafc&dates=64748b" alt="GitHub streak" />
 </picture>
+
+<br/>
+<sub><code>STREAK + CONTRIBUTION TELEMETRY AUTO-SYNCS DAILY VIA GITHUB ACTIONS</code></sub>
 
 </div>
 
@@ -102,7 +133,9 @@ philosophy:
 <div align="center">
 
 <!--QUOTE_START-->
-🧠 **Daily Thought:** *"Curiosity is the compass. Bugs are just detours."*
+🧠 **Daily Thought:** *"Talk is cheap. Show me the code. – Linus Torvalds"*
+
+<sub>`SYNC // 2026-12-24 01:45 UTC`</sub>
 <!--QUOTE_END-->
 
 <br/><br/>
@@ -110,7 +143,7 @@ philosophy:
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:111827,100:0d1117&height=90&section=footer" />
   <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:94a3b8,50:cbd5e1,100:e2e8f0&height=90&section=footer" />
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:111827,100:0d1117&height=90&section=footer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:111827,100:0d1117&height=90&section=footer" width="100%" alt="Footer" />
 </picture>
 
 </div>
