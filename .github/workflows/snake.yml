@@ -23,8 +23,32 @@ jobs:
         with:
           github_user_name: Md-nexus
           outputs: |
-            dist/snake.svg?palette=github-dark&color_snake=#22d3ee&color_dots=#1e293b,#0e7490,#0891b2,#22d3ee,#e879f9
-            dist/snake-light.svg?palette=github-light&color_snake=#0369a1&color_dots=#e2e8f0,#7dd3fc,#38bdf8,#0369a1,#db2777
+            dist/snake-hud.svg?palette=github-dark&color_snake=#22d3ee&color_dots=#1e293b,#0e7490,#0891b2,#22d3ee,#e879f9
+
+      - name: Add cyberpunk HUD frame to snake
+        run: |
+          python3 - <<'EOF'
+          path = "dist/snake-hud.svg"
+          svg = open(path, encoding="utf-8").read()
+
+          # Brighter empty cells on the dark panel.
+          svg = svg.replace("--ce:#1e293b", "--ce:#22314a")
+
+          frame = (
+              '<rect x="-16" y="-32" width="880" height="192" rx="8" fill="#070b12" stroke="#164e63" stroke-width="1.5"/>'
+              '<text x="2" y="-19" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="10" '
+              'fill="#22d3ee" letter-spacing="2">CONTRIBUTION MATRIX // LIVE FEED</text>'
+              '<circle cx="848" cy="-23" r="3" fill="#e879f9">'
+              '<animate attributeName="opacity" values="1;0.2;1" dur="1.8s" repeatCount="indefinite"/>'
+              '</circle>'
+          )
+
+          # Insert right after the opening <svg ...> tag.
+          idx = svg.index(">") + 1
+          svg = svg[:idx] + frame + svg[idx:]
+          open(path, "w", encoding="utf-8").write(svg)
+          print("Patched", path)
+          EOF
 
       - name: Push snake to output branch
         uses: crazy-max/ghaction-github-pages@v4
