@@ -1,0 +1,50 @@
+<svg width="900" height="150" viewBox="0 0 900 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="900" y2="150" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#05070d"/>
+      <stop offset="0.5" stop-color="#0a1322"/>
+      <stop offset="1" stop-color="#05070d"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#e879f9" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-60%" width="160%" height="220%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#000" opacity="0.35"/>
+    </pattern>
+    <style>
+      .t { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-weight: 800; letter-spacing: 12px; }
+      .m { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 2px; }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="898" height="148" rx="10" fill="url(#bg)" stroke="#164e63" stroke-width="1.5"/>
+  <path d="M1 38H899" stroke="#0e2a3a" stroke-width="1"/>
+  <circle cx="26" cy="20" r="4" fill="#e879f9">
+    <animate attributeName="opacity" values="1;0.25;1" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+  <text x="40" y="24" class="m" font-size="10" fill="#67e8f9">NODE 0xDEADBEEF // UPLINK STABLE</text>
+  <text x="874" y="24" text-anchor="end" class="m" font-size="10" fill="#f0abfc">SECTOR 07 // GHOST PROTOCOL</text>
+
+  <g filter="url(#glow)">
+    <text x="450" y="103" text-anchor="middle" class="t" font-size="62" fill="#22d3ee" opacity="0.65">
+      MD-NEXUS
+      <animateTransform attributeName="transform" type="translate" values="4 0;-4 0;2 0;0 0" dur="3.6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.6;0.25;0.7;0.35;0.6" dur="3.6s" repeatCount="indefinite"/>
+    </text>
+    <text x="450" y="103" text-anchor="middle" class="t" font-size="62" fill="#e879f9" opacity="0.6">
+      MD-NEXUS
+      <animateTransform attributeName="transform" type="translate" values="-4 0;4 0;-2 0;0 0" dur="3.6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.5;0.2;0.65;0.3;0.5" dur="3.6s" repeatCount="indefinite"/>
+    </text>
+    <text x="450" y="103" text-anchor="middle" class="t" font-size="62" fill="#f8fafc">MD-NEXUS</text>
+  </g>
+
+  <text x="450" y="131" text-anchor="middle" class="m" font-size="11" fill="#94a3b8">LOCAL-FIRST SYSTEMS &#8226; ENGINEERING &#8226; TOOLS BUILT OUT OF SPITE</text>
+  <rect x="1" y="1" width="898" height="148" rx="10" fill="url(#scan)" pointer-events="none"/>
+  <rect x="1" y="1" width="898" height="2" fill="url(#line)"/>
+</svg>

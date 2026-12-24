@@ -1,0 +1,35 @@
+name: Contribution Snake
+
+on:
+  schedule:
+    - cron: "30 0 * * *" # Runs once a day at 00:30 UTC
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate snake animation
+        uses: Platane/snk@v3
+        with:
+          github_user_name: Md-nexus
+          outputs: |
+            dist/snake.svg?palette=github-dark&color_snake=#22d3ee&color_dots=#1e293b,#0e7490,#0891b2,#22d3ee,#e879f9
+            dist/snake-light.svg?palette=github-light&color_snake=#0369a1&color_dots=#e2e8f0,#7dd3fc,#38bdf8,#0369a1,#db2777
+
+      - name: Push snake to output branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
