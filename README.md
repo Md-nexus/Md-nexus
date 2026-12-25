@@ -74,6 +74,7 @@
   <img src="https://img.shields.io/badge/STATUS-SHIPPING_DAILY-070b12?style=flat-square&labelColor=0e2a3a&color=e879f9" />
 </p>
 
+<a href="https://github.com/Md-nexus?tab=repositories"><img src="assets/now-compiling.svg" width="100%" alt="Now compiling: latest public commit" /></a>
 <a href="https://github.com/Md-nexus/Hoard"><img src="assets/build-hoard.svg" width="100%" alt="Hoard (ACTIVE): Save videos from Instagram, TikTok, X and 1000+ sites straight from the Android share sheet. Runs in the background. Stack: flutter kotlin yt-dlp" /></a>
 <a href="https://github.com/Md-nexus/The-Citizen-s-Handbook"><img src="assets/build-the-citizen-s-handbook.svg" width="100%" alt="The Citizen&#x27;s Handbook (ACTIVE): Open-source, offline-first Nigerian civic-rights and legal-literacy platform. Know your rights. Understand the law. Protect yourself. Stack: kotlin flutter offline" /></a>
 <a href="https://github.com/Md-nexus/Chain-Cert"><img src="assets/build-chain-cert.svg" width="100%" alt="Chain-Cert (LIVE): Decentralized credential verification. Tamper-proof academic and professional document auditing on Ethereum Sepolia. Stack: javascript solidity web3" /></a>
@@ -92,23 +93,7 @@ Some builds stay in the private lab until they are ready to fly. The five above 
 <a name="arsenal"></a>
 <img src="https://raw.githubusercontent.com/Md-nexus/Md-nexus/main/assets/head-arsenal.svg" alt="03 // ARSENAL" width="100%" />
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Flutter-0d1117?style=flat-square&logo=flutter&logoColor=54C5F8" />
-  <img src="https://img.shields.io/badge/Dart-0d1117?style=flat-square&logo=dart&logoColor=0175C2" />
-  <img src="https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=FFD43B" />
-  <img src="https://img.shields.io/badge/Rust-0d1117?style=flat-square&logo=rust&logoColor=FFFFFF" />
-  <img src="https://img.shields.io/badge/C-0d1117?style=flat-square&logo=c&logoColor=A8B9CC" />
-  <img src="https://img.shields.io/badge/Kotlin-0d1117?style=flat-square&logo=kotlin&logoColor=7F52FF" />
-  <img src="https://img.shields.io/badge/PyTorch-0d1117?style=flat-square&logo=pytorch&logoColor=EE4C2C" />
-  <img src="https://img.shields.io/badge/Supabase-0d1117?style=flat-square&logo=supabase&logoColor=3ECF8E" />
-  <img src="https://img.shields.io/badge/Solidity-0d1117?style=flat-square&logo=solidity&logoColor=FFFFFF" />
-  <img src="https://img.shields.io/badge/Cloudflare-0d1117?style=flat-square&logo=cloudflare&logoColor=F38020" />
-  <img src="https://img.shields.io/badge/Linux-0d1117?style=flat-square&logo=linux&logoColor=FCC624" />
-  <img src="https://img.shields.io/badge/FFmpeg-0d1117?style=flat-square&logo=ffmpeg&logoColor=007808" />
-  <img src="https://img.shields.io/badge/Blender-0d1117?style=flat-square&logo=blender&logoColor=F5792A" />
-  <img src="https://img.shields.io/badge/Git-0d1117?style=flat-square&logo=git&logoColor=F05032" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-0d1117?style=flat-square&logo=githubactions&logoColor=2088FF" />
-</p>
+<img src="assets/arsenal.svg" width="100%" alt="Arsenal: Dart, Python, Rust, C, Kotlin, Solidity, Flutter, PyTorch, Supabase, Cloudflare, Linux, FFmpeg, Blender, Git, Actions" />
 
 <img src="https://raw.githubusercontent.com/Md-nexus/Md-nexus/main/assets/divider.svg" alt="divider" width="100%" />
 
@@ -159,9 +144,9 @@ Some builds stay in the private lab until they are ready to fly. The five above 
 
 <div align="center">
 
-<a href="https://github.com/Md-nexus"><img src="https://img.shields.io/badge/GITHUB-Md--nexus-070b12?style=for-the-badge&logo=github&logoColor=f8fafc&labelColor=0e2a3a" /></a>
-<a href="https://github.com/Md-nexus?tab=repositories"><img src="https://img.shields.io/badge/REPOS-EXPLORE-070b12?style=for-the-badge&logo=gitbook&logoColor=22d3ee&labelColor=0e2a3a" /></a>
-<a href="https://github.com/Md-nexus?tab=stars"><img src="https://img.shields.io/badge/STARS-THE_GOOD_STUFF-070b12?style=for-the-badge&logo=githubsponsors&logoColor=e879f9&labelColor=0e2a3a" /></a>
+<a href="https://github.com/Md-nexus"><img src="assets/port-github.svg" width="31%" alt="Open github" /></a>
+<a href="https://github.com/Md-nexus?tab=repositories"><img src="assets/port-repos.svg" width="31%" alt="Open repos" /></a>
+<a href="https://github.com/Md-nexus?tab=stars"><img src="assets/port-stars.svg" width="31%" alt="Open stars" /></a>
 
 <br/><br/>
 

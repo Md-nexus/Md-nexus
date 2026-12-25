@@ -34,6 +34,11 @@ jobs:
       - name: Run quote updater
         run: python quote_updater.py
 
+      - name: Update now-compiling panel
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python now_compiling.py
+
       - name: Commit and push README
         run: |
           # Commit as the profile owner so the contribution graph and streak
@@ -41,12 +46,12 @@ jobs:
           git config --global user.name "Md-nexus"
           git config --global user.email "131878048+Md-nexus@users.noreply.github.com"
 
-          if git diff --quiet README.md; then
+          if git diff --quiet README.md assets/now-compiling.svg; then
             echo "No changes to README.md; skipping commit."
             exit 0
           fi
 
-          git add README.md
+          git add README.md assets/now-compiling.svg
           git commit -m "🔁 Daily profile sync"
           git pull --rebase --autostash origin main
           git push
