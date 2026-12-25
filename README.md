@@ -74,13 +74,11 @@
   <img src="https://img.shields.io/badge/STATUS-SHIPPING_DAILY-070b12?style=flat-square&labelColor=0e2a3a&color=e879f9" />
 </p>
 
-| # | Project | Domain | Overview | Stack | Status |
-| :-: | :--- | :--- | :--- | :--- | :---: |
-| `01` | 📥 **[Hoard](https://github.com/Md-nexus/Hoard)** | 📱 Android | Save videos from Instagram, TikTok, X and 1000+ sites straight from the Android share sheet — runs in the background. | `Flutter` `Kotlin` `yt-dlp` | <img src="https://img.shields.io/badge/ACTIVE-22d3ee?style=flat-square" alt="ACTIVE" /> |
-| `02` | ⚖️ **[The Citizen's Handbook](https://github.com/Md-nexus/The-Citizen-s-Handbook)** | 🏛️ Civic Tech | Open-source, offline-first Nigerian civic-rights and legal-literacy platform. Know your rights. Understand the law. Protect yourself. | `Kotlin` `Flutter` `Offline` | <img src="https://img.shields.io/badge/ACTIVE-22d3ee?style=flat-square" alt="ACTIVE" /> |
-| `03` | 🔗 **[Chain-Cert](https://github.com/Md-nexus/Chain-Cert)** | 🔐 Web3 | Decentralized credential verification. Tamper-proof academic and professional document auditing on Ethereum Sepolia. | `JavaScript` `Solidity` `Web3` | <img src="https://img.shields.io/badge/LIVE-e879f9?style=flat-square" alt="LIVE" /> |
-| `04` | 🧠 **[SLM](https://github.com/Md-nexus/SLM)** | 🛰️ AI Lab | A small language model built from scratch — tokenizers, attention, training loops, one bug at a time. | `Python` `PyTorch` | <img src="https://img.shields.io/badge/LAB-f59e0b?style=flat-square" alt="LAB" /> |
-| `05` | 🎬 **[Hardsubber Tool](https://github.com/Md-nexus/Hardsubber_Tool)** | 🎞️ Media Tools | Fast batch subtitle burn-in tool, built because the existing workflows were clunky. | `Python` `FFmpeg` | <img src="https://img.shields.io/badge/SHIPPED-22c55e?style=flat-square" alt="SHIPPED" /> |
+<a href="https://github.com/Md-nexus/Hoard"><img src="assets/build-hoard.svg" width="100%" alt="Hoard (ACTIVE): Save videos from Instagram, TikTok, X and 1000+ sites straight from the Android share sheet. Runs in the background. Stack: flutter kotlin yt-dlp" /></a>
+<a href="https://github.com/Md-nexus/The-Citizen-s-Handbook"><img src="assets/build-the-citizen-s-handbook.svg" width="100%" alt="The Citizen&#x27;s Handbook (ACTIVE): Open-source, offline-first Nigerian civic-rights and legal-literacy platform. Know your rights. Understand the law. Protect yourself. Stack: kotlin flutter offline" /></a>
+<a href="https://github.com/Md-nexus/Chain-Cert"><img src="assets/build-chain-cert.svg" width="100%" alt="Chain-Cert (LIVE): Decentralized credential verification. Tamper-proof academic and professional document auditing on Ethereum Sepolia. Stack: javascript solidity web3" /></a>
+<a href="https://github.com/Md-nexus/SLM"><img src="assets/build-slm.svg" width="100%" alt="SLM (LAB): A small language model built from scratch: tokenizers, attention, training loops, one bug at a time. Stack: python pytorch" /></a>
+<a href="https://github.com/Md-nexus/Hardsubber_Tool"><img src="assets/build-hardsubber_tool.svg" width="100%" alt="Hardsubber Tool (SHIPPED): Fast batch subtitle burn-in tool, built because the existing workflows were clunky. Stack: python ffmpeg" /></a>
 
 <details>
 <summary><b>&#128193; ACCESS FULL REPOSITORY VAULT</b></summary>

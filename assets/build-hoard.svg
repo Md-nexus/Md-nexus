@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="196" viewBox="0 0 760 196" font-family="ui-monospace,Menlo,Consolas,monospace">
+<style>.s{animation:s 6s linear 0.0s infinite;opacity:0}@keyframes s{0%{transform:translateY(0);opacity:.5}40%,100%{transform:translateY(160px);opacity:0}}.b{animation:b 1.2s steps(1) infinite}@keyframes b{50%{opacity:0}}@media(prefers-reduced-motion:reduce){.s,.b{animation:none}}</style>
+<path d="M1 1H738L759 22V195H22L1 174Z" fill="#070b12" stroke="#22d3ee" stroke-opacity=".7" stroke-width="1.5"/>
+<path d="M1 34H759" stroke="#164e63"/>
+<text x="24" y="23" font-size="13" fill="#64748b">nexus@grid:~/builds$ cat Hoard.sys</text>
+<circle class="b" cx="652" cy="18" r="4" fill="#22d3ee"/>
+<text x="730" y="23" text-anchor="end" font-size="14" font-weight="700" fill="#22d3ee">ACTIVE</text>
+<text x="24" y="70" font-size="24" font-weight="700" fill="#f8fafc">&gt; Hoard<tspan class="b" fill="#22d3ee">_</tspan></text>
+<text x="736" y="70" text-anchor="end" font-size="14" fill="#22d3ee">//android</text>
+<text x="24" y="104" fill="#cbd5e1" font-size="16">Save videos from Instagram, TikTok, X and 1000+ sites straight from</text><text x="24" y="128" fill="#cbd5e1" font-size="16">the Android share sheet. Runs in the background.</text>
+<text x="24" y="178" font-size="14" fill="#22d3ee">[flutter]  [kotlin]  [yt-dlp]</text>
+<text x="736" y="178" text-anchor="end" font-size="14" fill="#e879f9">ACCESS &gt;&gt;</text>
+<rect class="s" x="3" y="34" width="754" height="2" fill="#22d3ee"/>
+</svg>
